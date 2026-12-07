@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>雪茄海淘导航｜古巴与非古雪茄直邮中国商户索引</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="hero-eyebrow">面向中国青岛及国内雪茄爱好者 · 实测核验导航</p>
+        <h1>雪茄海淘导航</h1>
+        <p class="hero-desc">
+          逐站打开官网与 Shipping / Delivery / FAQ 页面核实直邮政策、运费、时效与付款方式。
+          优先置顶明确支持直邮中国的商户，并将已核实高风险/欺诈网站严格隔离展示。
+        </p>
+      </div>
+      <div class="hero-actions">
+        <a class="hero-risk-link" href="#risk-section">
+          查看风险提示专区（<span id="hero-risk-count">0</span> 家黑名单） ↓
+        </a>
+        <span class="hero-date" id="last-updated-badge">最后核实：2026-12-08</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- 数据概览条 -->
+    <section class="stats-grid" aria-label="导航站收录概览">
+      <button type="button" class="stat-card" id="stat-total-btn" title="查看全部收录站点">
+        <span class="stat-label">收录站点总数</span>
+        <strong class="stat-value" id="stat-total">-</strong>
+        <span class="stat-sub">与 data/sites.csv 1:1 对应</span>
+      </button>
+      <button type="button" class="stat-card stat-card-china" id="stat-china-btn" title="点击筛选明确直邮中国">
+        <span class="stat-label">明确直邮中国</span>
+        <strong class="stat-value" id="stat-china">-</strong>
+        <span class="stat-sub">点击快速筛选直邮商家</span>
+      </button>
+      <div class="stat-card">
+        <span class="stat-label">覆盖国家 / 地区</span>
+        <strong class="stat-value" id="stat-regions">-</strong>
+        <span class="stat-sub">欧 / 美 / 澳 / 港等主流产地渠道</span>
+      </div>
+      <a class="stat-card stat-card-risk" href="#risk-section" title="跳转到高风险排除清单">
+        <span class="stat-label">隔离高风险 / 骗子站</span>
+        <strong class="stat-value" id="stat-risk">-</strong>
+        <span class="stat-sub">严禁当作正常商家推荐 ↓</span>
+      </a>
+    </section>
+
+    <!-- 搜索与三维度筛选区 -->
+    <section class="filters-panel" aria-label="搜索与多维度筛选">
+      <div class="search-row">
+        <div class="search-input-wrap">
+          <span class="search-icon" aria-hidden="true">🔍</span>
+          <input
+            type="search"
+            id="search-input"
+            placeholder="搜索网站名称、网址、地区、币种、付款方式、运费或备注（支持空格多词）..."
+            autocomplete="off"
+          >
+          <button type="button" id="clear-search-btn" class="clear-search-btn" hidden aria-label="清空搜索词">
+            ✕
+          </button>
+        </div>
+
+        <label class="china-only-toggle" for="china-only-checkbox">
+          <input type="checkbox" id="china-only-checkbox">
+          <span class="toggle-track" aria-hidden="true"></span>
+          <span class="toggle-text">仅看能直邮中国</span>
+        </label>
+      </div>
+
+      <div class="filter-groups">
+        <div class="filter-group">
+          <span class="filter-label">是否直邮中国</span>
+          <div class="chip-list" id="filter-china" role="group" aria-label="按是否直邮中国筛选"></div>
+        </div>
+
+        <div class="filter-group">
+          <span class="filter-label">雪茄种类</span>
+          <div class="chip-list" id="filter-category" role="group" aria-label="按雪茄种类筛选"></div>
+        </div>
+
+        <div class="filter-group">
+          <span class="filter-label">所在地区</span>
+          <div class="chip-list" id="filter-region" role="group" aria-label="按网站所在地区筛选"></div>
+        </div>
+      </div>
+
+      <div class="toolbar-row">
+        <div class="result-summary" id="result-summary" aria-live="polite">
+          正在加载数据...
+        </div>
+        <div class="toolbar-controls">
+          <label class="sort-label" for="sort-select">排序</label>
+          <select id="sort-select" class="sort-select">
+            <option value="default">直邮中国优先（默认）</option>
+            <option value="region">按地区归类排序</option>
+            <option value="name">按名称 A–Z 排序</option>
+          </select>
+          <button type="button" id="toggle-details-btn" class="tool-btn">展开全部详情</button>
+          <button type="button" id="reset-filters-btn" class="tool-btn tool-btn-secondary">重置筛选</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 推荐商户卡片列表 -->
+    <section aria-label="雪茄海淘商家列表">
+      <div class="site-grid" id="site-grid"></div>
+      <div class="empty-state" id="empty-state" hidden>
+        <p class="empty-title">没有找到符合当前筛选条件的网站</p>
+        <p class="empty-desc">可以尝试减少关键词、放宽地区限制或关闭「仅看能直邮中国」。</p>
+        <button type="button" id="empty-reset-btn" class="tool-btn tool-btn-primary">重置全部筛选条件</button>
+      </div>
+    </section>
+
+    <!-- 独立风险提示专区（严格隔离 8 家骗子/高风险站点） -->
+    <section class="risk-section" id="risk-section" aria-labelledby="risk-section-title">
+      <div class="risk-header">
+        <div>
+          <span class="risk-badge">⚠️ 风险警示 · 严禁推荐</span>
+          <h2 id="risk-section-title">高风险 / 欺诈网站排除清单（仅展示 <span id="risk-list-count">8</span> 家）</h2>
+          <p class="risk-intro">
+            以下网站经 Reddit <code>r/cubancigars</code>、独立口碑投诉或页面核查存在假货、模板欺诈、盗图无货或收钱不发货风险，
+            <strong>绝不收录进上方推荐列表</strong>。域名仅作纯文本公示，不提供跳转链接以防误点。
+          </p>
+        </div>
+      </div>
+
+      <div class="risk-grid" id="risk-grid"></div>
+
+      <p class="risk-footnote" id="risk-footnote"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        <strong>合规与清关提示：</strong>中国个人邮寄进境烟草制品需遵守海关个人自用合理数量限值与行邮税规定，下单前请务必核实各网站最新结算页运费、包税/不包税条款及青岛当地口岸清关政策。
+      </p>
+      <p class="footer-meta">
+        全站展示数据与底表 <code>data/sites.csv</code> / <code>data/sites.json</code> 保持 1:1 一致；离线或本地可直接打开 <code>site/index.html</code> 浏览。
+      </p>
+    </div>
+  </footer>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -1,40 +1,41 @@
-# 雪茄海淘导航项目进度说明（断点续做记录）
+# 雪茄海淘导航项目进度说明（断点续做与交付记录）
 
 - **最后更新日期**：2026-12-08
-- **当前阶段**：阶段二（数据核查与底表完善）✅ **已完成并全部达标，待用户确认底表后启动阶段三建站**
+- **当前阶段**：阶段三（静态建站）& 阶段四（自查验收）✅ **已全部完成**
 - **核查进度**：累计候选 `217` 家，已核实 `217 / 217`（100%）
 
-## 一、核心底线指标达标统计
+## 一、核心底线指标达标统计（`scripts/validate_data.py` 只读校验通过）
 
 | 指标 | 底线要求 | 当前实际结果 | 达标情况 |
 | --- | --- | --- | --- |
 | 候选清单总数 | >= 120 | **217** | ✅ 达标 |
-| 实际收录总数 | >= 100 | **112** | ✅ 达标 |
-| 明确直邮中国 (`是`) | >= 40 | **42** (另有 `否` 57 家、`未明确` 13 家) | ✅ 达标 |
-| 雪茄种类 — 综合 | >= 20 | **64** | ✅ 达标 |
+| 实际收录总数 | >= 100 | **113**（GitHub 原 112 家零改动 + 用户指定 `cigar-113` `cn.cohcigars.com`） | ✅ 达标 |
+| 明确直邮中国 (`是`) | >= 40 | **43** (另有 `否` 57 家、`未明确` 13 家) | ✅ 达标 |
+| 雪茄种类 — 综合 | >= 20 | **65** | ✅ 达标 |
 | 雪茄种类 — 古巴 | >= 20 | **23** | ✅ 达标 |
 | 雪茄种类 — 非古 | >= 20 | **25** | ✅ 达标 |
-| 每个收录地区数量 | >= 4 | 瑞士(25)、美国(24)、英国(21)、德国(15)、香港(13)、加拿大(6)、澳大利亚(6)；另经用户豁免，比利时(1)、荷兰(1) | ✅ 主地区全部达标，小地区经豁免纳入 |
+| 每个收录地区数量 | >= 4 | 瑞士(25)、美国(24)、英国(21)、德国(15)、香港(14)、加拿大(6)、澳大利亚(6)；另经用户豁免，比利时(1)、荷兰(1) | ✅ 主地区全部达标，小地区经豁免纳入 |
 
-## 二、风险排除与地区门槛说明
+## 二、阶段三建站与风险隔离说明
 
-- **风险/不可信/失效/拦截网站库**（`data/risk_sites.json`，共 100 条）：
-  - 明确欺诈/假货/高风险排除 (`risk_scam`)：8 家（含 The Cigars House、Swiss Cuban Cigars、Ciggaros Emporium、Montefortuna、VIP Cuban Cigars、Havana Castle Cigars、Cuban Cigars Ireland、SoloCigars）。
-  - 无法访问/倒闭/非在线商城 (`dead_or_invalid`)：35 家。
-  - Cloudflare Turnstile / 403 / 429 反爬阻断且不绕过 (`blocked_unverified`)：57 家。
-  - 2026-12-08 用户决定：CoH Cigars（cigarsofhabanos.com）从风险库移除。它与用户正在盯的 CoH 清仓页（cn.cohcigars.com）可能是两家店混淆，且无单独核实记录，故先移出风险库，不直接加入主表，待单独核实 cohcigars.com 后再定。
-- **未达 4 家地区暂缓纳入记录**（`data/deferred_small_regions.json`，共 4 条）：
-  - 荷兰（2 家：LCDH Amsterdam、Sigaren-Online.nl）、比利时（1 家：LCDH Antwerp）、多米尼加（1 家：Cigar Country）。
-  - 2026-12-08 用户决定：豁免小地区 4 家要求，把其中能直邮中国的 2 家放回主表：LCDH Knokke（比利时，cigar-111，Rest of World 列表含 China，€45/满 €850 免邮）和 LCDH Maastricht（荷兰，cigar-112，运费表单列 China €35，满 €500 免邮）。两家 shipping 页已由 Muse 复核通过。
+- **静态导航网站（`site/`）**：
+  - `site/index.html`：单页中文导航，包含总览指标卡、实时关键词搜索、「仅看能直邮中国」开关、地区 / 雪茄种类 / 是否直邮中国三维度筛选、排序与一键重置、以及独立风险提示专区。
+  - `site/styles.css`：纯原生响应式样式，桌面端 3 列 / 平板 2 列 / 手机端单列自适应。
+  - `site/app.js`：纯 DOM API 安全渲染，支持多词组合搜索、直邮中国优先置顶、详情抽屉展开海关税费/付款方式/核实日期、以及外链安全属性控制。
+  - `site/data.js`：由 `scripts/build_site_data.py` 从只读底表自动生成，确保直接双击 `site/index.html`（`file://` 协议）即可零报错打开。
+- **风险提示专区隔离**：仅展示 `data/risk_sites.json` 中 `8` 家明确欺诈/高风险站点（域名纯文本展示，无任何跳转链接）；另有 `35` 家失效/非电商站与 `57` 家反爬阻断站保留在 `data/risk_sites.json` 中，均不混入推荐列表。
+- **CoH 收录说明**：遵照用户 2026-12-08 确认，已将 `https://cn.cohcigars.com/`（`CoH Cigars (CN 中文站)`）作为 `cigar-113` 纳入主底表，原有 `cigar-001` ~ `cigar-112` 与 `TASK.md` 均未做改动。
 
-## 三、数据交付文件
+## 三、交付文件清单
 
-- `data/sites.csv`（112 条已核实推荐底表，UTF-8-SIG 编码，Excel 可直接打开）
-- `data/sites.json`（与 CSV 完全对应的 JSON 结构化底表）
-- `data/risk_sites.json`（100 条风险警示与排除明细）
-- `data/deferred_small_regions.json`（4 条不足 4 家地区暂缓记录）
-- `data/candidates.json`（217 家候选清单及最终核查状态）
+- `site/index.html`、`site/styles.css`、`site/app.js`、`site/data.js`（可直接打开的静态导航网站）
+- `data/sites.csv`、`data/sites.json`（113 条 1:1 对应推荐底表）
+- `data/risk_sites.json`（100 条风险/失效/拦截排除明细，含 8 条 `risk_scam`）
+- `data/deferred_small_regions.json`（4 条暂缓小地区记录）
+- `data/candidates.json`（217 家候选清单）
+- `scripts/validate_data.py`（只读校验脚本）与 `scripts/build_site_data.py`（前端数据生成脚本）
+- `README.md`（含完整验收说明）与 `data/progress.md` / `PROGRESS.md`
 
-## 四、下一步工作
+## 四、后续维护提示
 
-等待用户审核并确认上述数据底表无误后，立即进入 **阶段三：搭建面向中国青岛雪茄爱好者的静态导航网站**（实现地区/雪茄种类/直邮中国三维度筛选、关键词实时搜索、风险提示专区及手机端响应式适配）并完成阶段四全站自查与交付。
+如需增删商家，仅需编辑 `data/sites.json` / `data/sites.csv` 后依次运行 `python3 scripts/validate_data.py` 与 `python3 scripts/build_site_data.py` 即可同步更新导航网站；本地修改尚未自动 `git push` 至 GitHub 仓库。
