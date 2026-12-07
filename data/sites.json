@@ -2014,23 +2014,5 @@
     "verified_date": "2026-12-07",
     "shipping_source_url": "https://www.lacasadelhabanomaastricht.nl/us/service/shipping-returns/",
     "id": "cigar-112"
-  },
-  {
-    "id": "cigar-113",
-    "name": "CoH Cigars (CN 中文站)",
-    "url": "https://cn.cohcigars.com/",
-    "region": "香港",
-    "category": "综合",
-    "ships_to_china": "是",
-    "shipping_fee": "以结算页实时显示为准（用户指定直接收录）",
-    "delivery_time": "以官网发货通知及结算页为准",
-    "min_order_limit": "以结算页实时显示为准",
-    "customs_tax_note": "商品价格通常不含目的地关税与清关费用，由收件人自行承担（以官网最新条款为准）",
-    "payment_methods": "主流信用卡 / 借记卡（以结算页实时显示为准）",
-    "language": "简体中文",
-    "currency": "USD / CNY（以结算页实时显示为准）",
-    "notes": "CoH 面向中国用户的中文站点（用户指定直接收录），香港恒温仓体系，同时售卖古巴与非古雪茄并常设清仓专区；下单前请以结算页最新运费、支付与清关条款为准",
-    "verified_date": "2026-12-08",
-    "shipping_source_url": "https://cn.cohcigars.com/"
   }
 ]
