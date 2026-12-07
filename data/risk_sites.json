@@ -1,12 +1,5 @@
 [
   {
-    "name": "CoH Cigars (Cigars of Habanos)",
-    "url": "https://www.cigarsofhabanos.com",
-    "exclusion_type": "risk_scam",
-    "reason": "命中红线名单：cigarsofhabanos.com / cohcigars.com 多处被投诉卖假货或收钱不发货，且访问跳转 cohcigars.com 后返回 HTTP 403 Cloudflare 验证拦截。",
-    "verified_date": "2026-12-07"
-  },
-  {
     "name": "Lecigare",
     "url": "https://www.lecigare.ch",
     "exclusion_type": "blocked_unverified",

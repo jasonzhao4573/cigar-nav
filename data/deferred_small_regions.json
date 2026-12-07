@@ -1,24 +1,5 @@
 [
   {
-    "name": "LCDH Knokke (Dominique London Belgium)",
-    "url": "https://www.lacasadelhabano-dl.be/",
-    "region": "比利时",
-    "category": "古巴",
-    "ships_to_china": "是",
-    "shipping_fee": "国际运费：未满 €850 收 €45；满 €850 全球免邮",
-    "delivery_time": "bPost 预计 7-10 个工作日（条款页亦提及全球 15-20 个工作日）",
-    "min_order_limit": "无最低消费限制（满 €850 免国际运费）",
-    "customs_tax_note": "买家全权承担关税税费；清关失败退回将扣除退回邮费及 20% 重新入库费；丢失经承运商确认后可补发或退款",
-    "payment_methods": "信用卡等在线支付（经 Viva Wallet 网关处理）",
-    "language": "英文",
-    "currency": "EUR",
-    "notes": "比利时 Dominique London 运营，Rest of World 国家列表明确含 China 且可寄古巴与非古（不寄美加）；定价较高",
-    "verified_date": "2026-12-07",
-    "shipping_source_url": "https://www.lacasadelhabano-dl.be/delivery-and-returns",
-    "id": "cigar-013",
-    "defer_reason": "该地区（比利时）受当地远程禁售烟草法规或单一平台限制，全网真实可核验线上商家不足4家底线，故按收录门槛暂不纳入主导航推荐表"
-  },
-  {
     "name": "LCDH Antwerp",
     "url": "https://www.lcdhantwerp.com/",
     "region": "比利时",
@@ -36,25 +17,6 @@
     "shipping_source_url": "https://www.lcdhantwerp.com/terms-conditions/",
     "id": "cigar-014",
     "defer_reason": "该地区（比利时）受当地远程禁售烟草法规或单一平台限制，全网真实可核验线上商家不足4家底线，故按收录门槛暂不纳入主导航推荐表"
-  },
-  {
-    "name": "LCDH Maastricht",
-    "url": "https://www.lacasadelhabanomaastricht.nl/us/",
-    "region": "荷兰",
-    "category": "古巴",
-    "ships_to_china": "是",
-    "shipping_fee": "配送表明确列出 China €35（不含税 €30）；订单满 €500 免邮",
-    "delivery_time": "国际订单通常在 28 天内送达",
-    "min_order_limit": "无最低消费限制（满 €500 免运费）",
-    "customs_tax_note": "买家承担目的地海关关税与税费，商家不承担且不因税费接受退货",
-    "payment_methods": "在线支付（结账页面提供）",
-    "language": "英文、荷兰文",
-    "currency": "EUR（页面可切 GBP/HKD）",
-    "notes": "荷兰马斯特里赫特官方 LCDH；运费表罕见明确单列 China €35 及满 €500 免邮",
-    "verified_date": "2026-12-07",
-    "shipping_source_url": "https://www.lacasadelhabanomaastricht.nl/us/service/shipping-returns/",
-    "id": "cigar-017",
-    "defer_reason": "该地区（荷兰）受当地远程禁售烟草法规或单一平台限制，全网真实可核验线上商家不足4家底线，故按收录门槛暂不纳入主导航推荐表"
   },
   {
     "name": "LCDH Amsterdam",
