@@ -1,0 +1,1955 @@
+[
+  {
+    "cand_id": "cand-001",
+    "name": "TopCubans",
+    "url": "https://www.topcubans.com",
+    "domain": "topcubans.com",
+    "guess_region": "瑞士",
+    "priority": true,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-002",
+    "name": "Online-Cigars",
+    "url": "https://www.online-cigars.com",
+    "domain": "online-cigars.com",
+    "guess_region": "瑞士",
+    "priority": true,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-003",
+    "name": "CigarOne",
+    "url": "https://www.cigarone.com",
+    "domain": "cigarone.com",
+    "guess_region": "瑞士",
+    "priority": true,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-004",
+    "name": "iHavanas",
+    "url": "https://www.ihavanas.com",
+    "domain": "ihavanas.com",
+    "guess_region": "瑞士",
+    "priority": true,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-005",
+    "name": "Cuban Lou's",
+    "url": "https://www.cubanlous.com",
+    "domain": "cubanlous.com",
+    "guess_region": "瑞士",
+    "priority": true,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-006",
+    "name": "CoH Cigars (Cigars of Habanos)",
+    "url": "https://www.cigarsofhabanos.com",
+    "domain": "cigarsofhabanos.com",
+    "guess_region": "香港",
+    "priority": true,
+    "status": "risk_scam"
+  },
+  {
+    "cand_id": "cand-007",
+    "name": "C.Gars Ltd",
+    "url": "https://www.cgarsltd.co.uk",
+    "domain": "cgarsltd.co.uk",
+    "guess_region": "英国",
+    "priority": true,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-008",
+    "name": "Cigar Terminal",
+    "url": "https://www.cigarterminal.com",
+    "domain": "cigarterminal.com",
+    "guess_region": "瑞士",
+    "priority": true,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-009",
+    "name": "Lecigare",
+    "url": "https://www.lecigare.ch",
+    "domain": "lecigare.ch",
+    "guess_region": "瑞士",
+    "priority": true,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-010",
+    "name": "Cigars Europe",
+    "url": "https://www.cigarseurope.eu",
+    "domain": "cigarseurope.eu",
+    "guess_region": "比利时",
+    "priority": true,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-011",
+    "name": "EGM Cigars",
+    "url": "https://www.egmcigars.com",
+    "domain": "egmcigars.com",
+    "guess_region": "瑞士",
+    "priority": true,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-012",
+    "name": "Cigars Unlimited",
+    "url": "https://thecigarsunlimited.com",
+    "domain": "thecigarsunlimited.com",
+    "guess_region": "瑞士",
+    "priority": true,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-013",
+    "name": "Surrey Cigars",
+    "url": "https://www.surreycigars.com",
+    "domain": "surreycigars.com",
+    "guess_region": "英国",
+    "priority": true,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-014",
+    "name": "DROP Cigar Club",
+    "url": "https://dropcigarclub.com",
+    "domain": "dropcigarclub.com",
+    "guess_region": "美国",
+    "priority": true,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-015",
+    "name": "Friends of Habanos (FoH)",
+    "url": "https://www.fohcigars.com",
+    "domain": "fohcigars.com",
+    "guess_region": "澳大利亚",
+    "priority": true,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-016",
+    "name": "Havana House",
+    "url": "https://www.havanahouse.co.uk",
+    "domain": "havanahouse.co.uk",
+    "guess_region": "英国",
+    "priority": true,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-017",
+    "name": "James J. Fox (London)",
+    "url": "https://www.jjfox.co.uk",
+    "domain": "jjfox.co.uk",
+    "guess_region": "英国",
+    "priority": true,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-018",
+    "name": "LCDH St. Kitts",
+    "url": "https://shop.lcdh.com",
+    "domain": "shop.lcdh.com",
+    "guess_region": "圣基茨",
+    "priority": true,
+    "status": "dead_or_invalid"
+  },
+  {
+    "cand_id": "cand-019",
+    "name": "LCDH Knokke",
+    "url": "https://www.lacasadelhabano-knokke.be",
+    "domain": "lacasadelhabano-knokke.be",
+    "guess_region": "比利时",
+    "priority": true,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-020",
+    "name": "LCDH Antwerp",
+    "url": "https://www.lcdhantwerp.com",
+    "domain": "lcdhantwerp.com",
+    "guess_region": "比利时",
+    "priority": true,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-021",
+    "name": "LCDH Hamburg",
+    "url": "https://www.thecigarsmoker.com",
+    "domain": "thecigarsmoker.com",
+    "guess_region": "德国",
+    "priority": true,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-022",
+    "name": "LCDH Geneva",
+    "url": "https://www.lacasadelhabano-geneve.com",
+    "domain": "lacasadelhabano-geneve.com",
+    "guess_region": "瑞士",
+    "priority": true,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-023",
+    "name": "LCDH Maastricht",
+    "url": "https://www.lacasadelhabanomaastricht.nl",
+    "domain": "lacasadelhabanomaastricht.nl",
+    "guess_region": "荷兰",
+    "priority": true,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-024",
+    "name": "LCDH Amsterdam",
+    "url": "https://lcdh-amsterdam.com",
+    "domain": "lcdh-amsterdam.com",
+    "guess_region": "荷兰",
+    "priority": true,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-025",
+    "name": "LCDH Teddington (Hava Havana)",
+    "url": "https://www.havahavana.com",
+    "domain": "havahavana.com",
+    "guess_region": "英国",
+    "priority": true,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-026",
+    "name": "The Cigars House",
+    "url": "https://www.thecigarshouse.com",
+    "domain": "thecigarshouse.com",
+    "guess_region": "未知",
+    "priority": false,
+    "status": "risk_scam"
+  },
+  {
+    "cand_id": "cand-027",
+    "name": "Swiss Cuban Cigars",
+    "url": "https://www.swisscubancigars.com",
+    "domain": "swisscubancigars.com",
+    "guess_region": "未知",
+    "priority": false,
+    "status": "risk_scam"
+  },
+  {
+    "cand_id": "cand-028",
+    "name": "Ciggaros Emporium",
+    "url": "https://www.ciggarosemporium.com",
+    "domain": "ciggarosemporium.com",
+    "guess_region": "未知",
+    "priority": false,
+    "status": "risk_scam"
+  },
+  {
+    "cand_id": "cand-029",
+    "name": "Montefortuna Cigars",
+    "url": "https://www.montefortunacigars.com",
+    "domain": "montefortunacigars.com",
+    "guess_region": "未知",
+    "priority": false,
+    "status": "risk_scam"
+  },
+  {
+    "cand_id": "cand-030",
+    "name": "House of Grauer",
+    "url": "https://www.houseofgrauer.com",
+    "domain": "houseofgrauer.com",
+    "guess_region": "瑞士",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-031",
+    "name": "Gestocigars",
+    "url": "https://www.gestocigars.ch",
+    "domain": "gestocigars.ch",
+    "guess_region": "瑞士",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-032",
+    "name": "Zigarrenversand.ch",
+    "url": "https://www.zigarrenversand.ch",
+    "domain": "zigarrenversand.ch",
+    "guess_region": "瑞士",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-033",
+    "name": "Zigarren-Online.ch",
+    "url": "https://www.zigarren-online.ch",
+    "domain": "zigarren-online.ch",
+    "guess_region": "瑞士",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-034",
+    "name": "Cigarpassion",
+    "url": "https://www.cigarpassion.ch",
+    "domain": "cigarpassion.ch",
+    "guess_region": "瑞士",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-035",
+    "name": "Tabashop Montreux",
+    "url": "https://www.tabashop.ch",
+    "domain": "tabashop.ch",
+    "guess_region": "瑞士",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-036",
+    "name": "Casa Del Puro",
+    "url": "https://www.casadelpuro.com",
+    "domain": "casadelpuro.com",
+    "guess_region": "瑞士",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-037",
+    "name": "Siglomundo",
+    "url": "https://www.siglomundo.ch",
+    "domain": "siglomundo.ch",
+    "guess_region": "瑞士",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-038",
+    "name": "Cigar Must",
+    "url": "https://www.cigarmust.com",
+    "domain": "cigarmust.com",
+    "guess_region": "瑞士",
+    "priority": false,
+    "status": "dead_or_invalid"
+  },
+  {
+    "cand_id": "cand-039",
+    "name": "The Cigar Market",
+    "url": "https://www.thecigarmarket.ch",
+    "domain": "thecigarmarket.ch",
+    "guess_region": "瑞士",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-040",
+    "name": "CigarVIU",
+    "url": "https://www.cigarviu.com",
+    "domain": "cigarviu.com",
+    "guess_region": "瑞士",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-041",
+    "name": "Don Cigarro",
+    "url": "https://www.doncigarro.ch",
+    "domain": "doncigarro.ch",
+    "guess_region": "瑞士",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-042",
+    "name": "Manuel's",
+    "url": "https://www.manuels.ch",
+    "domain": "manuels.ch",
+    "guess_region": "瑞士",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-043",
+    "name": "PuroExpress",
+    "url": "https://www.puroexpress.com",
+    "domain": "puroexpress.com",
+    "guess_region": "瑞士",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-044",
+    "name": "Bellhop Cigars",
+    "url": "https://www.bellhopcigars.com",
+    "domain": "bellhopcigars.com",
+    "guess_region": "加拿大",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-045",
+    "name": "RSVP Cigars",
+    "url": "https://www.rsvpcigars.com",
+    "domain": "rsvpcigars.com",
+    "guess_region": "加拿大",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-046",
+    "name": "LCDH Basel",
+    "url": "https://www.lacasadelhabano-basel.ch",
+    "domain": "lacasadelhabano-basel.ch",
+    "guess_region": "瑞士",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-047",
+    "name": "Mr Cigar Shop",
+    "url": "https://www.mrcigarshop.com",
+    "domain": "mrcigarshop.com",
+    "guess_region": "未知",
+    "priority": false,
+    "status": "dead_or_invalid"
+  },
+  {
+    "cand_id": "cand-048",
+    "name": "VIP Cuban Cigars",
+    "url": "https://www.vipcubancigars.com",
+    "domain": "vipcubancigars.com",
+    "guess_region": "未知",
+    "priority": false,
+    "status": "risk_scam"
+  },
+  {
+    "cand_id": "cand-049",
+    "name": "Bond Roberts",
+    "url": "https://www.bondroberts.com",
+    "domain": "bondroberts.com",
+    "guess_region": "澳大利亚",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-050",
+    "name": "Cigarworld.ch",
+    "url": "https://www.cigarworld.ch",
+    "domain": "cigarworld.ch",
+    "guess_region": "瑞士",
+    "priority": false,
+    "status": "dead_or_invalid"
+  },
+  {
+    "cand_id": "cand-051",
+    "name": "Simply Cigars",
+    "url": "https://www.simplycigars.co.uk",
+    "domain": "simplycigars.co.uk",
+    "guess_region": "英国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-052",
+    "name": "Turmeaus",
+    "url": "https://www.turmeaus.co.uk",
+    "domain": "turmeaus.co.uk",
+    "guess_region": "英国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-053",
+    "name": "Robert Graham 1874",
+    "url": "https://www.robertgraham1874.com",
+    "domain": "robertgraham1874.com",
+    "guess_region": "英国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-054",
+    "name": "GQ Tobaccos",
+    "url": "https://www.gqtobaccos.com",
+    "domain": "gqtobaccos.com",
+    "guess_region": "英国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-055",
+    "name": "Smoke-King",
+    "url": "https://www.smoke-king.co.uk",
+    "domain": "smoke-king.co.uk",
+    "guess_region": "英国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-056",
+    "name": "My Smoking Shop",
+    "url": "https://www.mysmokingshop.co.uk",
+    "domain": "mysmokingshop.co.uk",
+    "guess_region": "英国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-057",
+    "name": "Gauntleys Cigars",
+    "url": "https://www.gauntleyscigars.com",
+    "domain": "gauntleyscigars.com",
+    "guess_region": "英国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-058",
+    "name": "Aston's of Manchester",
+    "url": "https://www.astonsofmanchester.co.uk",
+    "domain": "astonsofmanchester.co.uk",
+    "guess_region": "英国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-059",
+    "name": "Sautter Cigars",
+    "url": "https://www.sauttercigars.com",
+    "domain": "sauttercigars.com",
+    "guess_region": "英国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-060",
+    "name": "Davidoff of London",
+    "url": "https://www.davidofflondon.com",
+    "domain": "davidofflondon.com",
+    "guess_region": "英国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-061",
+    "name": "Cigar Nights",
+    "url": "https://www.cigarnights.co.uk",
+    "domain": "cigarnights.co.uk",
+    "guess_region": "英国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-062",
+    "name": "Boutique Smokes",
+    "url": "https://www.boutiquesmokes.co.uk",
+    "domain": "boutiquesmokes.co.uk",
+    "guess_region": "英国",
+    "priority": false,
+    "status": "dead_or_invalid"
+  },
+  {
+    "cand_id": "cand-063",
+    "name": "The Cigar Room",
+    "url": "https://www.thecigarroom.co.uk",
+    "domain": "thecigarroom.co.uk",
+    "guess_region": "英国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-064",
+    "name": "LCDH London (Harrods)",
+    "url": "https://www.lacasadelhabanolondon.co.uk",
+    "domain": "lacasadelhabanolondon.co.uk",
+    "guess_region": "英国",
+    "priority": false,
+    "status": "dead_or_invalid"
+  },
+  {
+    "cand_id": "cand-065",
+    "name": "The Pipe Shop UK",
+    "url": "https://www.thepipeshop.co.uk",
+    "domain": "thepipeshop.co.uk",
+    "guess_region": "英国",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-066",
+    "name": "Mitchells Wine & Cigars",
+    "url": "https://www.mitchellswine.co.uk",
+    "domain": "mitchellswine.co.uk",
+    "guess_region": "英国",
+    "priority": false,
+    "status": "dead_or_invalid"
+  },
+  {
+    "cand_id": "cand-067",
+    "name": "Cigarworld.de",
+    "url": "https://www.cigarworld.de",
+    "domain": "cigarworld.de",
+    "guess_region": "德国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-068",
+    "name": "Noblego",
+    "url": "https://www.noblego.de",
+    "domain": "noblego.de",
+    "guess_region": "德国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-069",
+    "name": "Paul Bugge",
+    "url": "https://www.paul-bugge.com",
+    "domain": "paul-bugge.com",
+    "guess_region": "德国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-070",
+    "name": "Hacico",
+    "url": "https://www.hacico.de",
+    "domain": "hacico.de",
+    "guess_region": "德国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-071",
+    "name": "Zigarre.de",
+    "url": "https://www.zigarre.de",
+    "domain": "zigarre.de",
+    "guess_region": "德国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-072",
+    "name": "Cigarre24",
+    "url": "https://www.cigarre24.de",
+    "domain": "cigarre24.de",
+    "guess_region": "德国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-073",
+    "name": "Zigarren Herzog",
+    "url": "https://www.zigarren-herzog.com",
+    "domain": "zigarren-herzog.com",
+    "guess_region": "德国",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-074",
+    "name": "ZigarrenSchachtel",
+    "url": "https://www.zigarrenschachtel.de",
+    "domain": "zigarrenschachtel.de",
+    "guess_region": "德国",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-075",
+    "name": "Dan Pipe",
+    "url": "https://www.danpipe.de",
+    "domain": "danpipe.de",
+    "guess_region": "德国",
+    "priority": false,
+    "status": "dead_or_invalid"
+  },
+  {
+    "cand_id": "cand-076",
+    "name": "Tabak Brucker",
+    "url": "https://www.tabak-brucker.de",
+    "domain": "tabak-brucker.de",
+    "guess_region": "德国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-077",
+    "name": "Dalay Zigarren",
+    "url": "https://www.dalayzigarren.de",
+    "domain": "dalayzigarren.de",
+    "guess_region": "德国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-078",
+    "name": "StarkeZigarren",
+    "url": "https://www.starkezigarren.de",
+    "domain": "starkezigarren.de",
+    "guess_region": "德国",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-079",
+    "name": "Tabak Träber",
+    "url": "https://www.tabak-traeber.de",
+    "domain": "tabak-traeber.de",
+    "guess_region": "德国",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-080",
+    "name": "Tabak-Kontor",
+    "url": "https://www.tabak-kontor.de",
+    "domain": "tabak-kontor.de",
+    "guess_region": "德国",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-081",
+    "name": "Zigarrentraum",
+    "url": "https://www.zigarrentraum.de",
+    "domain": "zigarrentraum.de",
+    "guess_region": "德国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-082",
+    "name": "Neptune Cigar",
+    "url": "https://www.neptunecigar.com",
+    "domain": "neptunecigar.com",
+    "guess_region": "美国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-083",
+    "name": "Atlantic Cigar",
+    "url": "https://www.atlanticcigar.com",
+    "domain": "atlanticcigar.com",
+    "guess_region": "美国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-084",
+    "name": "Smokingpipes",
+    "url": "https://www.smokingpipes.com",
+    "domain": "smokingpipes.com",
+    "guess_region": "美国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-085",
+    "name": "Cigar Place",
+    "url": "https://www.cigarplace.biz",
+    "domain": "cigarplace.biz",
+    "guess_region": "美国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-086",
+    "name": "Corona Cigar Co.",
+    "url": "https://www.coronacigar.com",
+    "domain": "coronacigar.com",
+    "guess_region": "美国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-087",
+    "name": "Small Batch Cigar",
+    "url": "https://www.smallbatchcigar.com",
+    "domain": "smallbatchcigar.com",
+    "guess_region": "美国",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-088",
+    "name": "Cigars International",
+    "url": "https://www.cigarsinternational.com",
+    "domain": "cigarsinternational.com",
+    "guess_region": "美国",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-089",
+    "name": "Famous Smoke Shop",
+    "url": "https://www.famous-smoke.com",
+    "domain": "famous-smoke.com",
+    "guess_region": "美国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-090",
+    "name": "JR Cigars",
+    "url": "https://www.jrcigars.com",
+    "domain": "jrcigars.com",
+    "guess_region": "美国",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-091",
+    "name": "Holt's Cigar Company",
+    "url": "https://www.holts.com",
+    "domain": "holts.com",
+    "guess_region": "美国",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-092",
+    "name": "Fox Cigar",
+    "url": "https://www.foxcigar.com",
+    "domain": "foxcigar.com",
+    "guess_region": "美国",
+    "priority": false,
+    "status": "dead_or_invalid"
+  },
+  {
+    "cand_id": "cand-093",
+    "name": "Smoke Inn",
+    "url": "https://www.smokeinn.com",
+    "domain": "smokeinn.com",
+    "guess_region": "美国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-094",
+    "name": "Best Cigar Prices",
+    "url": "https://www.bestcigarprices.com",
+    "domain": "bestcigarprices.com",
+    "guess_region": "美国",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-095",
+    "name": "Mike's Cigars",
+    "url": "https://www.mikescigars.com",
+    "domain": "mikescigars.com",
+    "guess_region": "美国",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-096",
+    "name": "Gotham Cigars",
+    "url": "https://www.gothamcigars.com",
+    "domain": "gothamcigars.com",
+    "guess_region": "美国",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-097",
+    "name": "Thompson Cigar",
+    "url": "https://www.thompsoncigar.com",
+    "domain": "thompsoncigar.com",
+    "guess_region": "美国",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-098",
+    "name": "Cigar.com",
+    "url": "https://www.cigar.com",
+    "domain": "cigar.com",
+    "guess_region": "美国",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-099",
+    "name": "Serious Cigars",
+    "url": "https://www.seriouscigars.com",
+    "domain": "seriouscigars.com",
+    "guess_region": "美国",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-100",
+    "name": "2 Guys Cigars",
+    "url": "https://www.2guyscigars.com",
+    "domain": "2guyscigars.com",
+    "guess_region": "美国",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-101",
+    "name": "Cigar Page",
+    "url": "https://www.cigarpage.com",
+    "domain": "cigarpage.com",
+    "guess_region": "美国",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-102",
+    "name": "Oxford Cigar Company",
+    "url": "https://www.oxfordcigarcompany.com",
+    "domain": "oxfordcigarcompany.com",
+    "guess_region": "美国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-103",
+    "name": "Luxury Cigar Club",
+    "url": "https://www.luxurycigarclub.com",
+    "domain": "luxurycigarclub.com",
+    "guess_region": "美国",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-104",
+    "name": "Cuenca Cigars",
+    "url": "https://www.cuencacigars.com",
+    "domain": "cuencacigars.com",
+    "guess_region": "美国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-105",
+    "name": "Anthony's Cigar Emporium",
+    "url": "https://www.anthonyscigars.com",
+    "domain": "anthonyscigars.com",
+    "guess_region": "美国",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-106",
+    "name": "Wooden Indian Tobacco",
+    "url": "https://www.woodenindiantobacco.com",
+    "domain": "oodenindiantobacco.com",
+    "guess_region": "美国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-107",
+    "name": "Cigar Hustler",
+    "url": "https://www.cigarhustler.com",
+    "domain": "cigarhustler.com",
+    "guess_region": "美国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-108",
+    "name": "Absolute Cigars",
+    "url": "https://www.absolutecigars.com",
+    "domain": "absolutecigars.com",
+    "guess_region": "美国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-109",
+    "name": "Pyramid Cigars",
+    "url": "https://www.pyramidcigars.com",
+    "domain": "pyramidcigars.com",
+    "guess_region": "美国",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-110",
+    "name": "Cigar King",
+    "url": "https://www.cigarking.com",
+    "domain": "cigarking.com",
+    "guess_region": "美国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-111",
+    "name": "Bobalu Cigar Co.",
+    "url": "https://www.bobalu.com",
+    "domain": "bobalu.com",
+    "guess_region": "美国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-112",
+    "name": "Cuban Crafters",
+    "url": "https://www.cubancrafters.com",
+    "domain": "cubancrafters.com",
+    "guess_region": "美国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-113",
+    "name": "Nick's Cigar World",
+    "url": "https://www.nickscigarworld.com",
+    "domain": "nickscigarworld.com",
+    "guess_region": "美国",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-114",
+    "name": "Hiland's Cigars",
+    "url": "https://www.hilandscigars.com",
+    "domain": "hilandscigars.com",
+    "guess_region": "美国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-115",
+    "name": "BnB Tobacco",
+    "url": "https://www.bnbtobacco.com",
+    "domain": "bnbtobacco.com",
+    "guess_region": "美国",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-116",
+    "name": "Cigars Direct",
+    "url": "https://www.cigarsdirect.com",
+    "domain": "cigarsdirect.com",
+    "guess_region": "美国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-117",
+    "name": "Tampa Sweethearts",
+    "url": "https://www.tampasweethearts.com",
+    "domain": "tampasweethearts.com",
+    "guess_region": "美国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-118",
+    "name": "CigarBid",
+    "url": "https://www.cigarbid.com",
+    "domain": "cigarbid.com",
+    "guess_region": "美国",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-119",
+    "name": "NextCigar",
+    "url": "https://www.nextcigar.com",
+    "domain": "nextcigar.com",
+    "guess_region": "香港",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-120",
+    "name": "AuCigars",
+    "url": "https://www.aucigars.com",
+    "domain": "aucigars.com",
+    "guess_region": "香港",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-121",
+    "name": "Migratory Story",
+    "url": "https://www.migratorystory.com",
+    "domain": "migratorystory.com",
+    "guess_region": "香港",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-122",
+    "name": "House of CKC",
+    "url": "https://www.houseofckc.com",
+    "domain": "houseofckc.com",
+    "guess_region": "香港",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-123",
+    "name": "Tobacco Lifestyle",
+    "url": "https://www.tobaccolifestyle.com",
+    "domain": "tobaccolifestyle.com",
+    "guess_region": "香港",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-124",
+    "name": "Hamilton HK",
+    "url": "https://www.hamiltonhk.com",
+    "domain": "hamiltonhk.com",
+    "guess_region": "香港",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-125",
+    "name": "Ever Cigar",
+    "url": "https://www.evercigar.com",
+    "domain": "evercigar.com",
+    "guess_region": "香港",
+    "priority": false,
+    "status": "dead_or_invalid"
+  },
+  {
+    "cand_id": "cand-126",
+    "name": "Cigar Concept",
+    "url": "https://www.cigarconcept.com",
+    "domain": "cigarconcept.com",
+    "guess_region": "香港",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-127",
+    "name": "Bertie Cigar Lounge",
+    "url": "https://www.bertie-hk.com",
+    "domain": "bertie-hk.com",
+    "guess_region": "香港",
+    "priority": false,
+    "status": "dead_or_invalid"
+  },
+  {
+    "cand_id": "cand-128",
+    "name": "Cigar Chief",
+    "url": "https://cigarchief.com",
+    "domain": "cigarchief.com",
+    "guess_region": "加拿大",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-129",
+    "name": "Victory Cigars",
+    "url": "https://victorycigars.ca",
+    "domain": "victorycigars.ca",
+    "guess_region": "加拿大",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-130",
+    "name": "Cigar Vault",
+    "url": "https://cigarvault.ca",
+    "domain": "cigarvault.ca",
+    "guess_region": "加拿大",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-131",
+    "name": "CigarHaus",
+    "url": "https://cigarhaus.ca",
+    "domain": "cigarhaus.ca",
+    "guess_region": "加拿大",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-132",
+    "name": "Smoke Master Cigars",
+    "url": "https://www.smokemastercigars.com",
+    "domain": "smokemastercigars.com",
+    "guess_region": "加拿大",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-133",
+    "name": "Cigar Bodega",
+    "url": "https://www.cigarbodega.com",
+    "domain": "cigarbodega.com",
+    "guess_region": "加拿大",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-134",
+    "name": "Frank Correnti Cigars",
+    "url": "https://www.correnticigars.com",
+    "domain": "correnticigars.com",
+    "guess_region": "加拿大",
+    "priority": false,
+    "status": "dead_or_invalid"
+  },
+  {
+    "cand_id": "cand-135",
+    "name": "Havana Castle Cigars",
+    "url": "https://www.havanacastlecigars.com",
+    "domain": "havanacastlecigars.com",
+    "guess_region": "加拿大",
+    "priority": false,
+    "status": "risk_scam"
+  },
+  {
+    "cand_id": "cand-136",
+    "name": "Casa Del Humidor",
+    "url": "https://www.casadelhumidor.ca",
+    "domain": "casadelhumidor.ca",
+    "guess_region": "加拿大",
+    "priority": false,
+    "status": "dead_or_invalid"
+  },
+  {
+    "cand_id": "cand-137",
+    "name": "Cigar Port",
+    "url": "https://cigarport.ca",
+    "domain": "cigarport.ca",
+    "guess_region": "加拿大",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-138",
+    "name": "Thomas Hinds",
+    "url": "https://www.thtwinnipeg.com",
+    "domain": "thtwinnipeg.com",
+    "guess_region": "加拿大",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-139",
+    "name": "Ron's Cigar Store",
+    "url": "https://ronscigarstore.com",
+    "domain": "ronscigarstore.com",
+    "guess_region": "加拿大",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-140",
+    "name": "Cigar Hut",
+    "url": "https://www.cigarhut.com.au",
+    "domain": "cigarhut.com.au",
+    "guess_region": "澳大利亚",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-141",
+    "name": "Firmin Cigars",
+    "url": "https://www.firmincigars.com.au",
+    "domain": "firmincigars.com.au",
+    "guess_region": "澳大利亚",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-142",
+    "name": "Cigarworld Australia",
+    "url": "https://www.cigarworld.com.au",
+    "domain": "cigarworld.com.au",
+    "guess_region": "澳大利亚",
+    "priority": false,
+    "status": "dead_or_invalid"
+  },
+  {
+    "cand_id": "cand-143",
+    "name": "Alexanders Cigar Merchants",
+    "url": "https://www.cigars.com.au",
+    "domain": "cigars.com.au",
+    "guess_region": "澳大利亚",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-144",
+    "name": "The Index",
+    "url": "https://www.theindexcigars.com.au",
+    "domain": "theindexcigars.com.au",
+    "guess_region": "澳大利亚",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-145",
+    "name": "Sydney Cigar House",
+    "url": "https://www.sydneycigar.com.au",
+    "domain": "sydneycigar.com.au",
+    "guess_region": "澳大利亚",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-146",
+    "name": "Devlin's",
+    "url": "https://www.devlinsonline.com.au",
+    "domain": "devlinsonline.com.au",
+    "guess_region": "澳大利亚",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-147",
+    "name": "Ubercigar",
+    "url": "https://www.ubercigar.com.au",
+    "domain": "ubercigar.com.au",
+    "guess_region": "澳大利亚",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-148",
+    "name": "Cigar Box Australia",
+    "url": "https://www.cigarbox.com.au",
+    "domain": "cigarbox.com.au",
+    "guess_region": "澳大利亚",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-149",
+    "name": "LCDH Brussels",
+    "url": "https://lacasadelhabano.brussels",
+    "domain": "lacasadelhabano.brussels",
+    "guess_region": "比利时",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-150",
+    "name": "LCDH Antwerp (casadelhabanoantwerp.be)",
+    "url": "https://casadelhabanoantwerp.be",
+    "domain": "casadelhabanoantwerp.be",
+    "guess_region": "比利时",
+    "priority": false,
+    "status": "dead_or_invalid"
+  },
+  {
+    "cand_id": "cand-151",
+    "name": "Sigaren-Online.nl",
+    "url": "https://www.sigaren-online.nl",
+    "domain": "sigaren-online.nl",
+    "guess_region": "荷兰",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-152",
+    "name": "Tabakado",
+    "url": "https://www.tabakado.nl",
+    "domain": "tabakado.nl",
+    "guess_region": "荷兰",
+    "priority": false,
+    "status": "dead_or_invalid"
+  },
+  {
+    "cand_id": "cand-153",
+    "name": "P.G.C. Hajenius",
+    "url": "https://www.hajenius.com",
+    "domain": "hajenius.com",
+    "guess_region": "荷兰",
+    "priority": false,
+    "status": "dead_or_invalid"
+  },
+  {
+    "cand_id": "cand-154",
+    "name": "James J. Fox Dublin",
+    "url": "https://jamesfox.ie",
+    "domain": "jamesfox.ie",
+    "guess_region": "爱尔兰",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-155",
+    "name": "Cuban Cigars Ireland",
+    "url": "https://www.cubancigarsireland.com",
+    "domain": "cubancigarsireland.com",
+    "guess_region": "爱尔兰",
+    "priority": false,
+    "status": "risk_scam"
+  },
+  {
+    "cand_id": "cand-156",
+    "name": "Royal Spirit UAE",
+    "url": "https://www.royalspirit.ae",
+    "domain": "royalspirit.ae",
+    "guess_region": "阿联酋",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-157",
+    "name": "Andorra Toba",
+    "url": "https://andorratoba.co",
+    "domain": "andorratoba.co",
+    "guess_region": "安道尔",
+    "priority": false,
+    "status": "dead_or_invalid"
+  },
+  {
+    "cand_id": "cand-158",
+    "name": "LCDH Curacao",
+    "url": "https://www.lacasadelhabano-curacao.com",
+    "domain": "lacasadelhabano-curacao.com",
+    "guess_region": "库拉索",
+    "priority": false,
+    "status": "dead_or_invalid"
+  },
+  {
+    "cand_id": "cand-159",
+    "name": "Zigarrenschweiz",
+    "url": "https://www.zigarrenschweiz.ch",
+    "domain": "zigarrenschweiz.ch",
+    "guess_region": "瑞士",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-160",
+    "name": "Whisky & Zigarren",
+    "url": "https://www.whisky-zigarren.ch",
+    "domain": "hisky-zigarren.ch",
+    "guess_region": "瑞士",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-161",
+    "name": "Fumar.ch",
+    "url": "https://www.fumar.ch",
+    "domain": "fumar.ch",
+    "guess_region": "瑞士",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-162",
+    "name": "Kubazigarren.ch",
+    "url": "https://www.kubazigarren.ch",
+    "domain": "kubazigarren.ch",
+    "guess_region": "瑞士",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-163",
+    "name": "Urs Portmann Tabakwaren",
+    "url": "https://www.portmanntabak.ch",
+    "domain": "portmanntabak.ch",
+    "guess_region": "瑞士",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-164",
+    "name": "Tabakhaus Aarau",
+    "url": "https://www.tabak-haus.ch",
+    "domain": "tabak-haus.ch",
+    "guess_region": "瑞士",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-165",
+    "name": "Tabac Trends",
+    "url": "https://www.tabac-trends.ch",
+    "domain": "tabac-trends.ch",
+    "guess_region": "瑞士",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-166",
+    "name": "Finest Cuban Cigars",
+    "url": "https://www.finestcubancigars.com",
+    "domain": "finestcubancigars.com",
+    "guess_region": "未知",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-167",
+    "name": "Cigars of Cuba",
+    "url": "https://www.cigars-of-cuba.com",
+    "domain": "cigars-of-cuba.com",
+    "guess_region": "瑞士",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-168",
+    "name": "City of London Cigars",
+    "url": "https://www.cityoflondoncigars.com",
+    "domain": "cityoflondoncigars.com",
+    "guess_region": "英国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-169",
+    "name": "Rebellion Cigars",
+    "url": "https://www.rebellioncigars.co.uk",
+    "domain": "rebellioncigars.co.uk",
+    "guess_region": "英国",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-170",
+    "name": "The Cigar Shop UK",
+    "url": "https://www.the-cigar-shop.co.uk",
+    "domain": "the-cigar-shop.co.uk",
+    "guess_region": "英国",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-171",
+    "name": "Havana Cigar Exchange",
+    "url": "https://www.havanacigarexchange.com",
+    "domain": "havanacigarexchange.com",
+    "guess_region": "英国",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-172",
+    "name": "Cigarrenversand.de",
+    "url": "https://www.cigarrenversand.de",
+    "domain": "cigarrenversand.de",
+    "guess_region": "德国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-173",
+    "name": "Zigarrendirekt.de",
+    "url": "https://www.zigarrendirekt.de",
+    "domain": "zigarrendirekt.de",
+    "guess_region": "德国",
+    "priority": false,
+    "status": "dead_or_invalid"
+  },
+  {
+    "cand_id": "cand-174",
+    "name": "Zedaco",
+    "url": "https://www.zedaco.de",
+    "domain": "zedaco.de",
+    "guess_region": "德国",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-175",
+    "name": "Tabak-XXL",
+    "url": "https://www.tabak-xxl.de",
+    "domain": "tabak-xxl.de",
+    "guess_region": "德国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-176",
+    "name": "Pipes and Cigars",
+    "url": "https://www.pipesandcigars.com",
+    "domain": "pipesandcigars.com",
+    "guess_region": "美国",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-177",
+    "name": "Casa N7",
+    "url": "https://www.casanumber7.be",
+    "domain": "casanumber7.be",
+    "guess_region": "比利时",
+    "priority": false,
+    "status": "dead_or_invalid"
+  },
+  {
+    "cand_id": "cand-178",
+    "name": "De Kelle Cigars",
+    "url": "https://dekellecigars.be",
+    "domain": "dekellecigars.be",
+    "guess_region": "比利时",
+    "priority": false,
+    "status": "dead_or_invalid"
+  },
+  {
+    "cand_id": "cand-179",
+    "name": "Maison du Cigare",
+    "url": "https://maison-du-cigare.be",
+    "domain": "maison-du-cigare.be",
+    "guess_region": "比利时",
+    "priority": false,
+    "status": "dead_or_invalid"
+  },
+  {
+    "cand_id": "cand-180",
+    "name": "Cajephi",
+    "url": "https://cajephi.be",
+    "domain": "cajephi.be",
+    "guess_region": "比利时",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-181",
+    "name": "Au Plaisir de Vivre",
+    "url": "https://www.au-plaisir-de-vivre.be",
+    "domain": "au-plaisir-de-vivre.be",
+    "guess_region": "比利时",
+    "priority": false,
+    "status": "dead_or_invalid"
+  },
+  {
+    "cand_id": "cand-182",
+    "name": "Cigar Brothers",
+    "url": "https://www.cigarbrothers.com.au",
+    "domain": "cigarbrothers.com.au",
+    "guess_region": "澳大利亚",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-183",
+    "name": "The Smokin Cigar",
+    "url": "https://www.smokincigar.ca",
+    "domain": "smokincigar.ca",
+    "guess_region": "加拿大",
+    "priority": false,
+    "status": "dead_or_invalid"
+  },
+  {
+    "cand_id": "cand-184",
+    "name": "2000 Cigars",
+    "url": "https://www.2000cigars.ca",
+    "domain": "2000cigars.ca",
+    "guess_region": "加拿大",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-185",
+    "name": "Baracoa Tobacconist",
+    "url": "https://www.baracoacigars.ca",
+    "domain": "baracoacigars.ca",
+    "guess_region": "加拿大",
+    "priority": false,
+    "status": "dead_or_invalid"
+  },
+  {
+    "cand_id": "cand-186",
+    "name": "RSVP Cigars",
+    "url": "https://rsvp-cigars.com",
+    "domain": "rsvp-cigars.com",
+    "guess_region": "加拿大",
+    "priority": false,
+    "status": "dead_or_invalid"
+  },
+  {
+    "cand_id": "cand-187",
+    "name": "LCDH Samnaun",
+    "url": "https://www.lcdh-samnaun.ch",
+    "domain": "www.lcdh-samnaun.ch",
+    "guess_region": "瑞士",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-188",
+    "name": "Cigar Must (LCDH Lugano)",
+    "url": "https://lcdhswiss.com",
+    "domain": "lcdhswiss.com",
+    "guess_region": "瑞士",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-189",
+    "name": "LCDH Mendrisio",
+    "url": "https://www.lacasadelhabanomendrisio.ch",
+    "domain": "www.lacasadelhabanomendrisio.ch",
+    "guess_region": "瑞士",
+    "priority": false,
+    "status": "dead_or_invalid"
+  },
+  {
+    "cand_id": "cand-190",
+    "name": "LCDH Zurich",
+    "url": "https://www.la-casa-del-habano.ch",
+    "domain": "www.la-casa-del-habano.ch",
+    "guess_region": "瑞士",
+    "priority": false,
+    "status": "dead_or_invalid"
+  },
+  {
+    "cand_id": "cand-191",
+    "name": "Smoke.ch",
+    "url": "https://www.smoke.ch",
+    "domain": "www.smoke.ch",
+    "guess_region": "瑞士",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-192",
+    "name": "CSC Cigars",
+    "url": "https://csccigars.eu",
+    "domain": "csccigars.eu",
+    "guess_region": "未知",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-193",
+    "name": "Cigar Country",
+    "url": "https://cigarcountry.com",
+    "domain": "cigarcountry.com",
+    "guess_region": "多米尼加",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-194",
+    "name": "LCDH Bonn",
+    "url": "https://www.lcdh-bonn.de",
+    "domain": "www.lcdh-bonn.de",
+    "guess_region": "德国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-195",
+    "name": "Vabajo (LCDH Frankfurt)",
+    "url": "https://www.vabajo.de",
+    "domain": "www.vabajo.de",
+    "guess_region": "德国",
+    "priority": false,
+    "status": "dead_or_invalid"
+  },
+  {
+    "cand_id": "cand-196",
+    "name": "LCDH Leipzig",
+    "url": "https://www.lacasadelhabano-leipzig.de",
+    "domain": "www.lacasadelhabano-leipzig.de",
+    "guess_region": "德国",
+    "priority": false,
+    "status": "blocked_unverified"
+  },
+  {
+    "cand_id": "cand-197",
+    "name": "LCDH Koblenz",
+    "url": "https://la-casa-del-habano-koblenz.de",
+    "domain": "la-casa-del-habano-koblenz.de",
+    "guess_region": "德国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-198",
+    "name": "Premier Cigars HK",
+    "url": "https://www.premiercigars.com.hk",
+    "domain": "www.premiercigars.com.hk",
+    "guess_region": "香港",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-199",
+    "name": "Mist Pavilion",
+    "url": "https://mistpavilion.com",
+    "domain": "mistpavilion.com",
+    "guess_region": "香港",
+    "priority": false,
+    "status": "dead_or_invalid"
+  },
+  {
+    "cand_id": "cand-200",
+    "name": "Cigar Mafia HK",
+    "url": "https://www.cigarmafiahk.com",
+    "domain": "www.cigarmafiahk.com",
+    "guess_region": "香港",
+    "priority": false,
+    "status": "dead_or_invalid"
+  },
+  {
+    "cand_id": "cand-201",
+    "name": "Revolucion Lifestyles",
+    "url": "https://revolucionstyle.com",
+    "domain": "revolucionstyle.com",
+    "guess_region": "加拿大",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-202",
+    "name": "Humidor 1",
+    "url": "https://humidor1.ca",
+    "domain": "humidor1.ca",
+    "guess_region": "加拿大",
+    "priority": false,
+    "status": "dead_or_invalid"
+  },
+  {
+    "cand_id": "cand-203",
+    "name": "The Cuban Cigar Shop",
+    "url": "https://cubancigar-shop.com",
+    "domain": "cubancigar-shop.com",
+    "guess_region": "加拿大",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-204",
+    "name": "The Casablanca Tobacconist",
+    "url": "https://casablancatobacconist.com",
+    "domain": "casablancatobacconist.com",
+    "guess_region": "加拿大",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-205",
+    "name": "Mardo Cigars",
+    "url": "https://mardocigars.com",
+    "domain": "mardocigars.com",
+    "guess_region": "美国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-206",
+    "name": "Flying Cigar Co.",
+    "url": "https://www.flyingcigars.com",
+    "domain": "www.flyingcigars.com",
+    "guess_region": "未知",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-207",
+    "name": "4noggins",
+    "url": "https://www.4noggins.com",
+    "domain": "www.4noggins.com",
+    "guess_region": "美国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-208",
+    "name": "Iwan Ries",
+    "url": "https://www.iwanries.com",
+    "domain": "www.iwanries.com",
+    "guess_region": "美国",
+    "priority": false,
+    "status": "dead_or_invalid"
+  },
+  {
+    "cand_id": "cand-209",
+    "name": "C+ Infinity HK",
+    "url": "https://cigarinfinityhk.com",
+    "domain": "cigarinfinityhk.com",
+    "guess_region": "香港",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-210",
+    "name": "Cigar Stock HK",
+    "url": "https://cigar-stock.com",
+    "domain": "cigar-stock.com",
+    "guess_region": "香港",
+    "priority": false,
+    "status": "dead_or_invalid"
+  },
+  {
+    "cand_id": "cand-211",
+    "name": "Savour House HK",
+    "url": "https://savourhousehk.com",
+    "domain": "savourhousehk.com",
+    "guess_region": "香港",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-212",
+    "name": "SoloCigars",
+    "url": "https://www.solocigars.com",
+    "domain": "www.solocigars.com",
+    "guess_region": "未知",
+    "priority": false,
+    "status": "risk_scam"
+  },
+  {
+    "cand_id": "cand-213",
+    "name": "70Cigars",
+    "url": "https://70cigars.com",
+    "domain": "70cigars.com",
+    "guess_region": "未知",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-214",
+    "name": "HitCigars",
+    "url": "https://www.hitcigars.com",
+    "domain": "www.hitcigars.com",
+    "guess_region": "香港",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-215",
+    "name": "No.6 Cavendish",
+    "url": "https://www.no6cavendish.com",
+    "domain": "www.no6cavendish.com",
+    "guess_region": "英国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-216",
+    "name": "Tom Tom Cigars",
+    "url": "https://www.tomtomcigars.co.uk",
+    "domain": "www.tomtomcigars.co.uk",
+    "guess_region": "英国",
+    "priority": false,
+    "status": "included"
+  },
+  {
+    "cand_id": "cand-217",
+    "name": "Online Cigar Auctions",
+    "url": "https://www.onlinecigarauctions.com",
+    "domain": "www.onlinecigarauctions.com",
+    "guess_region": "英国",
+    "priority": false,
+    "status": "included"
+  }
+]

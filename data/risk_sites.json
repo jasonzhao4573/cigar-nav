@@ -1,0 +1,709 @@
+[
+  {
+    "name": "CoH Cigars (Cigars of Habanos)",
+    "url": "https://www.cigarsofhabanos.com",
+    "exclusion_type": "risk_scam",
+    "reason": "命中红线名单：cigarsofhabanos.com / cohcigars.com 多处被投诉卖假货或收钱不发货，且访问跳转 cohcigars.com 后返回 HTTP 403 Cloudflare 验证拦截。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Lecigare",
+    "url": "https://www.lecigare.ch",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 请求与正常浏览器访问均被 Cloudflare 安全人机验证（HTTP 403）拦截，按规范不绕过验证，无法核实页面内容与配送政策。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Friends of Habanos (FoH)",
+    "url": "https://www.fohcigars.com",
+    "exclusion_type": "blocked_unverified",
+    "reason": "澳大利亚著名古巴雪茄社区/论坛（24:24 论坛抢购模式）；首页可访问但论坛及条款/联系页（/forum/）均触发 Cloudflare Turnstile 人机验证（HTTP 403），未绕过，无法核实公开直邮政策。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Havana House",
+    "url": "https://www.havanahouse.co.uk",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 请求与正常浏览器访问均返回 HTTP 403 Cloudflare 安全验证（且伴随加载超时），按规范未绕过，无法核实。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "LCDH St. Kitts",
+    "url": "https://shop.lcdh.com",
+    "exclusion_type": "dead_or_invalid",
+    "reason": "原官网 lacasadelhabano.kn 连接超时，线上商城 shop.lcdh.com 在 curl 与正常浏览器访问时均返回 ERR_CONNECTION_CLOSED / 超时，当天无法访问。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "The Cigars House",
+    "url": "https://www.thecigarshouse.com",
+    "exclusion_type": "risk_scam",
+    "reason": "命中红线名单：Reddit r/cubancigars 2024-01-16 讨论共识为骗局，被指盗用他人照片行骗、无货可发；且实测返回 HTTP 403 Cloudflare 验证。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Swiss Cuban Cigars",
+    "url": "https://www.swisscubancigars.com",
+    "exclusion_type": "risk_scam",
+    "reason": "命中红线名单：r/cubancigars 与多个论坛长期将其列入售假/高风险黑名单，大量用户投诉假冒古巴雪茄与收钱不发货。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Ciggaros Emporium",
+    "url": "https://www.ciggarosemporium.com",
+    "exclusion_type": "risk_scam",
+    "reason": "命中红线名单：多处被投诉售假或收钱不发货；2026-12-07 实测打开已彻底变成印尼赌博网页（FOMOTOTO）。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Montefortuna Cigars",
+    "url": "https://www.montefortunacigars.com",
+    "exclusion_type": "risk_scam",
+    "reason": "2022年底被 r/cubancigars 实锤售卖假冒 Cohiba 并遭社区信任列表封杀除名；2026-12-07 实测网站连接超时（Read timed out）。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Cigarpassion",
+    "url": "https://www.cigarpassion.ch",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 请求返回 403 Cloudflare 人机验证拦截（Just a moment...），无法核实内容。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Tabashop Montreux",
+    "url": "https://www.tabashop.ch",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 请求返回 403 Cloudflare 人机验证拦截（Just a moment...），无法核实内容。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Casa Del Puro",
+    "url": "https://www.casadelpuro.com",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 请求返回 403 Cloudflare 人机验证拦截（Just a moment...），无法核实内容。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Cigar Must",
+    "url": "https://www.cigarmust.com",
+    "exclusion_type": "dead_or_invalid",
+    "reason": "2026-12-07 实测返回 HTTP 521 Web server is down（源站服务器宕机无响应）。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Don Cigarro",
+    "url": "https://www.doncigarro.ch",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 请求返回 403 访问拒绝，无法核实页面内容。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Manuel's",
+    "url": "https://www.manuels.ch",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 请求返回 403 Cloudflare 人机验证（Just a moment...），无法核实。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "RSVP Cigars",
+    "url": "https://www.rsvpcigars.com",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 请求返回 403 Cloudflare 人机验证（Just a moment...），无法核实。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Mr Cigar Shop",
+    "url": "https://www.mrcigarshop.com",
+    "exclusion_type": "dead_or_invalid",
+    "reason": "2026-12-07 实测连接超时（Read timed out），无法打开。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "VIP Cuban Cigars",
+    "url": "https://www.vipcubancigars.com",
+    "exclusion_type": "risk_scam",
+    "reason": "r/cubancigars 明确列入“Places NOT to Purchase”假货/骗局名单，被揭露与 Swiss Cuban Cigars 等同属仿冒镜像网络。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Bond Roberts",
+    "url": "https://www.bondroberts.com",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 请求返回 403 Cloudflare 人机验证拦截，无法核实。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Cigarworld.ch",
+    "url": "https://www.cigarworld.ch",
+    "exclusion_type": "dead_or_invalid",
+    "reason": "2026-12-07 实测 SSL 握手失败（SSLEOFError），网站无法正常访问。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Boutique Smokes",
+    "url": "https://www.boutiquesmokes.co.uk",
+    "exclusion_type": "dead_or_invalid",
+    "reason": "2026-12-07 实测该域名已自动跳转至无关赌博导航网站 comfypew.co.uk（Credit Card Casinos UK），按规范直接剔除。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "LCDH London (Harrods)",
+    "url": "https://www.lacasadelhabanolondon.co.uk",
+    "exclusion_type": "dead_or_invalid",
+    "reason": "实测该站仅为 Harrods 实体店与品鉴室形象展示页，无在线下单/购物车电商功能，不作为海淘电商收录。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "The Pipe Shop UK",
+    "url": "https://www.thepipeshop.co.uk",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 请求返回 403 Cloudflare 人机验证（Just a moment...），无法核实。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Mitchells Wine & Cigars",
+    "url": "https://www.mitchellswine.co.uk",
+    "exclusion_type": "dead_or_invalid",
+    "reason": "2026-12-07 实测返回 HTTP 520 Web server is returning an unknown error（源站故障无法访问）。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Zigarren Herzog",
+    "url": "https://zigarren-herzog.com",
+    "exclusion_type": "blocked_unverified",
+    "reason": "首页可访问但未探测到有效在线购物车流程，且配送/条款子页均返回 HTTP 429 限速拦截，无法核实。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "ZigarrenSchachtel",
+    "url": "https://www.zigarrenschachtel.de",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 请求返回 403 Cloudflare 人机验证（Just a moment...），无法核实。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Dan Pipe",
+    "url": "https://www.danpipe.de",
+    "exclusion_type": "dead_or_invalid",
+    "reason": "官网公告已于 2023-05-30 停止邮寄运营（Versandbetrieb eingestellt），业务转至 Cigarre24。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "StarkeZigarren",
+    "url": "https://www.starkezigarren.de",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 请求返回 403 Cloudflare 人机验证（Just a moment...），无法核实。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Tabak Träber",
+    "url": "https://www.tabak-traeber.de",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 请求返回 403 访问拒绝，无法核实。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Tabak-Kontor",
+    "url": "https://tabak-kontor.de",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 请求返回 403 Cloudflare 人机验证（Just a moment...），无法核实。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Small Batch Cigar",
+    "url": "https://www.smallbatchcigar.com",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 请求返回 403 Cloudflare 拦截，无法核实。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Cigars International",
+    "url": "https://www.cigarsinternational.com",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 请求返回 403 Access Denied 拦截，无法核实。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "JR Cigars",
+    "url": "https://www.jrcigars.com",
+    "exclusion_type": "blocked_unverified",
+    "reason": "首页返回空白渲染壳，未提取到有效商品与配送政策内容，无法核实。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Holt's Cigar Company",
+    "url": "https://www.holts.com",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 请求返回 202 反爬空挑战响应，无法读取页面内容。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Fox Cigar",
+    "url": "https://www.foxcigar.com",
+    "exclusion_type": "dead_or_invalid",
+    "reason": "实测访问自动重定向至非官方第三方仿冒域名 foxcigarasia.com，原官方站无法在当前网络直接核实，谨慎剔除。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Best Cigar Prices",
+    "url": "https://www.bestcigarprices.com",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 请求返回 403 Cloudflare 人机验证（Just a moment...），无法核实。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Mike's Cigars",
+    "url": "https://www.mikescigars.com",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 请求返回 403 Cloudflare 人机验证（Just a moment...），无法核实。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Gotham Cigars",
+    "url": "https://www.gothamcigars.com",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 请求返回 403 Cloudflare 拦截，无法核实。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Thompson Cigar",
+    "url": "https://www.thompsoncigar.com",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 请求返回 403 Access Denied 拦截，无法核实。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Cigar.com",
+    "url": "https://www.cigar.com",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 请求返回 403 Access Denied 拦截，无法核实。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Serious Cigars",
+    "url": "https://www.seriouscigars.com",
+    "exclusion_type": "blocked_unverified",
+    "reason": "跳转 casademontecristo.com 后返回空页面，无法读取内容核实。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "2 Guys Cigars",
+    "url": "https://www.2guyscigars.com",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 请求返回 403 访问拒绝，无法核实。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Cigar Page",
+    "url": "https://www.cigarpage.com",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 请求返回 403 Cloudflare 拦截，无法核实。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Luxury Cigar Club",
+    "url": "https://www.luxurycigarclub.com",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 请求返回 429 JS/Cookie 校验拦截，无法核实。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Anthony's Cigar Emporium",
+    "url": "https://www.anthonyscigars.com",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 请求返回 429 JS/Cookie 校验拦截，无法核实。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Pyramid Cigars",
+    "url": "https://www.pyramidcigars.com",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 请求返回 429 JS/Cookie 校验拦截，无法核实。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Nick's Cigar World",
+    "url": "https://www.nickscigarworld.com",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 请求返回 403 Cloudflare 人机验证拦截，无法核实。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "BnB Tobacco",
+    "url": "https://www.bnbtobacco.com",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 请求返回 429 JS/Cookie 校验拦截，无法核实。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "CigarBid",
+    "url": "https://www.cigarbid.com",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 请求返回 403 Access Denied 拦截，无法核实。",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Ever Cigar",
+    "url": "https://evercigar.com/",
+    "exclusion_type": "dead_or_invalid",
+    "reason": "站内仅为2015-2016年古巴雪茄发布资讯及QQ/微信联系方式，无价格与在线购物车",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Bertie Cigar Lounge",
+    "url": "https://www.bertie-hk.com/",
+    "exclusion_type": "dead_or_invalid",
+    "reason": "香港中环雪茄吧展示网站，无在线商城与购物车",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Cigar Vault",
+    "url": "https://cigarvault.ca",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 429 强制开启 JS/Cookie 反爬挑战，未能抓取核实",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "CigarHaus",
+    "url": "https://cigarhaus.ca",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 429 反爬拦截，无法核实",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Smoke Master Cigars",
+    "url": "https://www.smokemastercigars.com",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 403 Cloudflare 质询拦截，无法核实",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Cigar Bodega",
+    "url": "https://www.cigarbodega.com",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 429 反爬拦截，无法核实",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Frank Correnti Cigars",
+    "url": "https://www.correnticigars.com/",
+    "exclusion_type": "dead_or_invalid",
+    "reason": "多伦多手工卷烟作坊介绍官网，无在线雪茄购物车",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Havana Castle Cigars",
+    "url": "https://www.havanacastlecigars.com/",
+    "exclusion_type": "risk_scam",
+    "reason": "Reddit r/cubancigars 多贴投诉其出售疑似假冒古巴雪茄或错标古巴雪茄，按红线排除",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Casa Del Humidor",
+    "url": "https://casadelhumidor.ca/",
+    "exclusion_type": "dead_or_invalid",
+    "reason": "加拿大实体雪茄房宣传展示页，无在线下单商城",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Cigar Port",
+    "url": "https://cigarport.ca",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 429 反爬拦截，无法核实",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Thomas Hinds",
+    "url": "https://www.thtwinnipeg.com",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 429 反爬拦截，无法核实",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Ron's Cigar Store",
+    "url": "https://ronscigarstore.com",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 429 反爬拦截，无法核实",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Cigarworld Australia",
+    "url": "https://www.cigarworld.com.au",
+    "exclusion_type": "dead_or_invalid",
+    "reason": "HTTPS连接超时/无法访问",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "The Index",
+    "url": "https://www.theindexcigars.com.au",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 429 反爬拦截，无法核实",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Devlin's",
+    "url": "https://www.devlinsonline.com.au",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 429 反爬拦截，无法核实",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Cigar Box Australia",
+    "url": "https://www.cigarbox.com.au",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 429 反爬拦截，无法核实",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "LCDH Brussels",
+    "url": "https://lacasadelhabano.brussels",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 429 反爬拦截，无法核实",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "LCDH Antwerp (casadelhabanoantwerp.be)",
+    "url": "https://casadelhabanoantwerp.be/",
+    "exclusion_type": "dead_or_invalid",
+    "reason": "仅为安特卫普实体门店宣传页与营业时间展示，无在线雪茄商城（真实电商站为已收录的lcdhantwerp.com）",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Tabakado",
+    "url": "https://www.tabakado.nl/",
+    "exclusion_type": "dead_or_invalid",
+    "reason": "受荷兰远程烟草销售限制影响，线上仅售烟斗、保湿盒、打火机及配件，实际无手工雪茄在线商品",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "P.G.C. Hajenius",
+    "url": "https://www.hajenius.com/nl/",
+    "exclusion_type": "dead_or_invalid",
+    "reason": "荷兰阿姆斯特丹百年实体店官网，无线上雪茄销售购物车",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "James J. Fox Dublin",
+    "url": "https://jamesfox.ie",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 429 反爬拦截，无法核实",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Cuban Cigars Ireland",
+    "url": "https://cubancigarsireland.com/",
+    "exclusion_type": "risk_scam",
+    "reason": "FAQ页面直接残留杀毒软件/IT外包模板垃圾文字（Are free anti-virus software any good?），无任何爱尔兰注册实体地址，高度疑似仿冒欺诈站，按红线排除",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Royal Spirit UAE",
+    "url": "https://www.royalspirit.ae",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 429 反爬拦截，无法核实",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Andorra Toba",
+    "url": "https://andorratoba.co/",
+    "exclusion_type": "dead_or_invalid",
+    "reason": "仅为安道尔Tabacs Marfany企业简介联系页，无在线购买商城",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "LCDH Curacao",
+    "url": "https://www.lacasadelhabano-curacao.com/",
+    "exclusion_type": "dead_or_invalid",
+    "reason": "仅为静态宣传页面，无在线商品价格与购物车",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Fumar.ch",
+    "url": "https://www.fumar.ch",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 403 拦截，无法核实",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Cigars.ch",
+    "url": "https://www.cigars.ch",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 403/429 反爬拦截（前序抓取受限），无法核实",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Rebellion Cigars",
+    "url": "https://www.rebellioncigars.co.uk",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 403 Cloudflare 质询拦截，无法核实",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "The Cigar Shop UK",
+    "url": "https://www.the-cigar-shop.co.uk",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 429 反爬拦截，无法核实",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Havana Cigar Exchange",
+    "url": "https://www.havanacigarexchange.com",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 429 反爬拦截，无法核实",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Zigarrendirekt.de",
+    "url": "https://www.zigarrendirekt.de/",
+    "exclusion_type": "dead_or_invalid",
+    "reason": "页面内容极为空泛/未能渲染出有效在线雪茄商城与配送信息，按无效站点剔除",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Zedaco",
+    "url": "https://www.zedaco.de",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 403 Cloudflare 拦截，无法核实",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Pipes and Cigars",
+    "url": "https://www.pipesandcigars.com",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 403 Access Denied，无法核实",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Casa N7",
+    "url": "https://www.casanumber7.be/",
+    "exclusion_type": "dead_or_invalid",
+    "reason": "比利时酒类专卖网店，主要销售威士忌、朗姆及烈酒礼盒，并非专业雪茄电商",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "De Kelle Cigars",
+    "url": "https://dekellecigars.be/",
+    "exclusion_type": "dead_or_invalid",
+    "reason": "比利时概念实体店宣传网，无雪茄在线购物车与配送条款",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Maison du Cigare",
+    "url": "https://maison-du-cigare.be/",
+    "exclusion_type": "dead_or_invalid",
+    "reason": "比利时列日实体店介绍页，无配送条款与在线下单付款流程",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Cajephi",
+    "url": "https://cajephi.be",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 403 拒绝访问，无法核实",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Au Plaisir de Vivre",
+    "url": "https://www.au-plaisir-de-vivre.be/en/",
+    "exclusion_type": "dead_or_invalid",
+    "reason": "比利时滑铁卢门店简介页，主要路径均无实际配送/商城正文",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "The Smokin Cigar",
+    "url": "https://www.smokincigar.ca",
+    "exclusion_type": "dead_or_invalid",
+    "reason": "HTTPS/TLS握手失败（SSLEOFError），网站无法正常打开",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "2000 Cigars",
+    "url": "https://www.2000cigars.ca",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 403 Cloudflare 质询拦截，无法核实",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Baracoa Tobacconist",
+    "url": "https://www.baracoacigars.ca",
+    "exclusion_type": "dead_or_invalid",
+    "reason": "HTTPS/TLS握手失败（SSLEOFError），网站无法正常打开",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "RSVP Cigars",
+    "url": "https://rsvp-cigars.com/",
+    "exclusion_type": "dead_or_invalid",
+    "reason": "当前域名首页仅显示“Launching Soon”占位页面，无实际在售雪茄目录与结账功能",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "LCDH Mendrisio",
+    "url": "https://www.lacasadelhabanomendrisio.ch",
+    "exclusion_type": "dead_or_invalid",
+    "reason": "重定向至已收录同主体站点 lcdhswiss.com/it/，避免同网站重复收录",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Vabajo (LCDH Frankfurt)",
+    "url": "https://www.vabajo.com/",
+    "exclusion_type": "dead_or_invalid",
+    "reason": "主要为法兰克福雪茄酒吧休息室官网，未见可稳定核实的国际雪茄在线商城与运费政策",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "LCDH Leipzig",
+    "url": "https://www.lacasadelhabano-leipzig.de/",
+    "exclusion_type": "blocked_unverified",
+    "reason": "HTTP 403 Cloudflare 质询拦截，无法核实",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Mist Pavilion",
+    "url": "https://mistpavilion.com",
+    "exclusion_type": "dead_or_invalid",
+    "reason": "连接超时无法访问（Read timed out）",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Cigar Mafia HK",
+    "url": "https://www.cigarmafiahk.com/",
+    "exclusion_type": "dead_or_invalid",
+    "reason": "网站仅提供App库存查询与隐私条款，无直接可用的在线雪茄商城购物车",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Humidor 1",
+    "url": "https://humidor1.ca",
+    "exclusion_type": "dead_or_invalid",
+    "reason": "HTTPS/TLS握手失败（SSLEOFError），网站无法正常打开",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Iwan Ries",
+    "url": "https://www.iwanries.com",
+    "exclusion_type": "dead_or_invalid",
+    "reason": "实测HTTPS连接超时/异常，未能打开主页核实",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "Cigar Stock HK",
+    "url": "https://cigar-stock.com",
+    "exclusion_type": "dead_or_invalid",
+    "reason": "实测HTTPS连接超时/失败，无法访问",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "SoloCigars",
+    "url": "https://www.solocigars.com/",
+    "exclusion_type": "risk_scam",
+    "reason": "Reddit r/cubancigars 社区指出其与 Swiss Cuban Cigars 属同一关联网络，存在真伪争议及收货/品控差评投诉，按红线排除",
+    "verified_date": "2026-12-07"
+  },
+  {
+    "name": "LCDH Zurich",
+    "url": "https://www.la-casa-del-habano.ch/",
+    "exclusion_type": "dead_or_invalid",
+    "reason": "浏览器实测仅有实体店商品目录与价格展示，全站无购物车/结账功能（/cart/、/warenkorb/、/kasse/ 均404）",
+    "verified_date": "2026-12-07"
+  }
+]
